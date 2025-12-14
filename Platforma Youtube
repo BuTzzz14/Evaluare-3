@@ -1,0 +1,35 @@
+# Evaluare-3
+
+
+1. pozitionarea produsului 
+a. Oportunitatea, problema adresată si pozitionarea produsului
+
+Oportunitatea: Nevoia globala de a consuma si distribui continut video oricând, de pe orice dispozitiv (telefon, tableta, TV).
+Problema Adresata: Rezolva problema distributiei video la scara mare, gratuita, unde oricine poate deveni creator. 
+Pozitionare: Este cea mai mare platforma de video sharing. Se diferentiaza prin faptul ca oricine poate deveni creator si pe recomandarile personalizate in functie de algoritmul sau.
+
+b. Sumar al partilor implicate in proiectul produsului: stakeholders vs. utilizatori
+
+Consumatorii (Utilizatori): Cauta si vizioneaza videoclipuri. 
+Creatorii (YouTuberi): Isi construiesc un canal si monetizeaza continutul. 
+Advertiserii: Platesc pentru publicitate, mentinand platforma gratuita.
+
+c. Sumar al capabilitatilor produsului
+
+Incarcare si Redare: Poti incarcă orice video si il poti vedea, indiferent de dispozitiv.
+Cautare si Recomandare: Gasesti ce vrei si ti se sugereaza automat ce ti-ar placea sa vezi in continuare. 
+Comunitate si Interacțiune: Permite Like-uri, Comentarii, Abonamente si Live-streaming.
+
+2. prezentare a specificatiilor software
+a. Specificatii
+
+~Specificatii Functionale~ 
+Utilizatorul trebuie sa poata viziona reclame si sa aiba optiunea de a le sari dupa 5 secunde. 
+Sistemul trebuie sa ofere functii de control al vitezei de redare pentru toate videoclipurile.
+
+~Specificatii de Sistem~ 
+Player-ul video trebuie sa inceapa redarea in mai putin de 1 secunda, chiar si in zone cu internet mai slab. 
+Toate parolele utilizatorilor trebuie sa fie criptate si nu trebuie stocate in format lizibil.
+
+~Specificatii de Interfata~ 
+Interfata de utilizator trebuie sa ofere un mod intunecat pe care utilizatorul il poate activa din setari.
